@@ -15,16 +15,16 @@
 <img width="80px" height="80px" alt="block_of_raw_ruby.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/block_of_raw_ruby.png?raw=true"></img>
 <h3>Ruby Block</h3>
 <img width="80px" height="80px" alt="ruby_block.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/ruby_block.png?raw=true"></img>
-<h3>Fool's Gold Ore</h3>
+<h3>Pyrite Ore</h3>
 <img width="80px" height="80px" alt="fools_gold_ore.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_ore.png?raw=true"></img>
-<h3>Block of Raw Fool's Gold</h3>
+<h3>Block of Raw Pyrite</h3>
 <img width="80px" height="80px" alt="block_of_raw_fools_gold.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/block_of_raw_fools_gold.png?raw=true"></img>
-<h3>Fool's Gold Block</h3>
+<h3>Pyrite Block</h3>
 <img width="80px" height="80px" alt="fools_gold_block.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_block.png?raw=true"></img>
 <h2>Weapons</h2>
 <h3>Ruby Sword</h3>
 <img width="80px" height="80px" alt="ruby_sword.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/ruby_sword.png?raw=true"></img>
-<h3>Fool's Gold Sword</h3>
+<h3>Pyrite Sword</h3>
 <img width="80px" height="80px" alt="fools_gold_sword.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_sword.png?raw=true"></img>
 <h2>Tools</h2>
 <h3>Ruby Pickaxe</h3>
@@ -35,13 +35,13 @@
 <img width="80px" height="80px" alt="ruby_axe.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/ruby_axe.png?raw=true"></img>
 <h3>Ruby Hoe</h3>
 <img width="80px" height="80px" alt="ruby_hoe.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/ruby_hoe.png?raw=true"></img>
-<h3>Fool's Gold Pickaxe</h3>
+<h3>Pyrite Pickaxe</h3>
 <img width="80px" height="80px" alt="fools_gold_pickaxe.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_pickaxe.png?raw=true"></img>
-<h3>Fool's Gold Shovel</h3>
+<h3>Pyrite Shovel</h3>
 <img width="80px" height="80px" alt="fools_gold_shovel.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_shovel.png?raw=true"></img>
-<h3>Fool's Gold Axe</h3>
+<h3>Pyrite Axe</h3>
 <img width="80px" height="80px" alt="fools_gold_axe.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_axe.png?raw=true"></img>
-<h3>Fool's Gold Hoe</h3>
+<h3>Pyrite Hoe</h3>
 <img width="80px" height="80px" alt="fools_gold_hoe.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_hoe.png?raw=true"></img>
 <h2>Armor</h2>
 <h3>Ruby Helmet</h3>
@@ -52,16 +52,17 @@
 <img width="80px" height="80px" alt="ruby_leggings.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/ruby_leggings.png?raw=true"></img>
 <h3>Ruby Boots</h3>
 <img width="80px" height="80px" alt="ruby_boots.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/ruby_boots.png?raw=true"></img>
-<h3>Fool's Gold Helmet</h3>
+<h3>Pyrite Helmet</h3>
 <img width="80px" height="80px" alt="fools_gold_helmet.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_helmet.png?raw=true"></img>
-<h3>Fool's Gold Chestplate</h3>
+<h3>Pyrite Chestplate</h3>
 <img width="80px" height="80px" alt="fools_gold_chestplate.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_chestplate.png?raw=true"></img>
-<h3>Fool's Gold Leggings</h3>
+<h3>Pyrite Leggings</h3>
 <img width="80px" height="80px" alt="fools_gold_leggings.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_leggings.png?raw=true"></img>
-<h3>Fool's Gold Boots</h3>
+<h3>Pyrite Boots</h3>
 <img width="80px" height="80px" alt="fools_gold_boots.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_boots.png?raw=true"></img>
 <h2>Advancements</h2>
 <h3>Rubies!</h3>
 <h3>April Fool's!</h3>
 <h3>Fooled You!</h3>
 <h3>Am I rich???</h3>
+
