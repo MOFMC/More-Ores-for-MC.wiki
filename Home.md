@@ -4,9 +4,9 @@
 <img width="80px" height="80px" alt="raw_ruby.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/raw_ruby.png?raw=true"></img>
 <h3>Ruby</h3>
 <img width="80px" height="80px" alt="ruby.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/ruby.png?raw=true"></img>
-<h3>Raw Fool's Gold</h3>
+<h3>Raw Pyrite</h3>
 <img width="80px" height="80px" alt="raw_fools_gold.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/raw_fools_gold.png?raw=true"></img>
-<h3>Fool's Gold Ingot</h3>
+<h3>Pyrite Ingot</h3>
 <img width="80px" height="80px" alt="fools_gold_ingot.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_ingot.png?raw=true"></img>
 <h2>Blocks</h2>
 <h3>Ruby Ore</h3>
