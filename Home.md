@@ -47,3 +47,21 @@
 * Pyrite Pickaxe
 * Pyrite Hoe
 * Pyrite Shovel
+<h3>Titanium</h3>
+
+* Titanium Rod
+* Titanium Dust
+* Titanium Sword
+* Titanium Axe
+* Titanium Pickaxe
+* Titanium Hoe
+* Titanium Shovel
+<h3>Purple Sapphire</h3>
+
+* Purple Sapphire
+* Raw Purple Sapphire
+* Purple Sapphire Sword
+* Purple Sapphire Axe
+* Purple Sapphire Pickaxe
+* Purple Sapphire Hoe
+* Purple Sapphire Shovel
