@@ -90,3 +90,5 @@
 * Purple Sapphire Chestplate
 * Purple Sapphire Leggings
 * Purple Sapphire Boots
+<h2>In Development</h2>
+<h3>Tin Ore</h3>
