@@ -65,3 +65,28 @@
 * Purple Sapphire Pickaxe
 * Purple Sapphire Hoe
 * Purple Sapphire Shovel
+<h2>Armor</h2>
+<h3>Ruby</h3>
+
+* Ruby Helmet
+* Ruby Chestplate
+* Ruby Leggings
+* Ruby Boots
+<h3>Pyrite</h3>
+
+* Pyrite Helmet
+* Pyrite Chestplate
+* Pyrite Leggings
+* Pyrite Boots
+<h3>Titanium</h3>
+
+* Titanium Helmet
+* Titanium Chestplate
+* Titanium Leggings
+* Titanium Boots
+<h3>Purple Sapphire</h3>
+
+* Purple Sapphire Helmet
+* Purple Sapphire Chestplate
+* Purple Sapphire Leggings
+* Purple Sapphire Boots
