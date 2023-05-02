@@ -92,3 +92,4 @@
 * Purple Sapphire Boots
 <h2>In Development</h2>
 <h3>Tin Ore</h3>
+<h3>Potential: Light Crystal Ore</h3>
