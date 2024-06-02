@@ -55,6 +55,7 @@
 * Tin Stairs
 * Tin Slab
 * Tin Pressure Plate
+* Tin Button
 <h3>Rainbow</h3>
 
 * Rainbow Ore
@@ -102,6 +103,20 @@
 * Purple Sapphire Pickaxe
 * Purple Sapphire Hoe
 * Purple Sapphire Shovel
+<h3>Tin</h3>
+
+* Tin Ingot
+* Raw Tin
+* Tin Sword
+* Tin Pickaxe
+* Tin Axe
+* Tin Hoe
+* Tin Shovel
+<h3>Rainbow</h3>
+
+* Rainbow Gem
+* Rainbow 
+* Rainbow 
 <h2>Armor</h2>
 <h3>Ruby</h3>
 
