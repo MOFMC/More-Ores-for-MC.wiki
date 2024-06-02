@@ -6,28 +6,44 @@
 * Ruby Ore
 * Deepslate Ruby Ore
 * Nether Ruby Ore
+* End Ruby Ore
 * Block of Ruby
 * Block of Raw Ruby
+* Ruby Stairs
+* Ruby Slab
+* Ruby Pressure Plate
 <h3>Pyrite</h3>
 
 * Pyrite Ore
 * Deepslate Pyrite Ore
 * Nether Pyrite Ore
+* End Pyrite Ore
 * Block of Pyrite
 * Block of Raw Pyrite
+* Pyrite Stairs
+* Pyrite Slab
+* Pyrite Pressure Plate
 <h3>Titanium</h3>
 
 * Titanium Ore
 * Deepslate Titanium Ore
 * Nether Titanium Ore
+* End Titanium Ore
 * Block of Titanium
+* Titanium Stairs
+* Titanium Slab
+* Titanium Pressure Plate
 <h3>Purple Sapphire</h3>
 
 * Purple Sapphire Ore
 * Deepslate Purple Sapphire Ore
 * Nether Purple Sapphire Ore
+* End Purple Sapphire Ore
 * Block of Purple Sapphire
 * Block of Raw Purple Sapphire
+* Purple Sapphire Stairs
+* Purple Sapphire Slab
+* Purple Sapphire Pressure Plate
 <h2>Items</h2>
 <h3>Ruby</h3>
 
