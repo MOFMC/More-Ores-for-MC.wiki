@@ -44,6 +44,27 @@
 * Purple Sapphire Stairs
 * Purple Sapphire Slab
 * Purple Sapphire Pressure Plate
+<h3>Tin</h3>
+
+* Tin Ore
+* Deepslate Tin Ore
+* Nether Tin Ore
+* End Tin Ore
+* Block of Tin
+* Block of Raw Tin
+* Tin Stairs
+* Tin Slab
+* Tin Pressure Plate
+<h3>Rainbow</h3>
+
+* Rainbow Ore
+* Deepslate Rainbow Ore
+* Nether Rainbow Ore
+* End Rainbow Ore
+* Block of Rainbow
+* Rainbow Stairs
+* Rainbow Slab
+* Rainbow Pressure Plate
 <h2>Items</h2>
 <h3>Ruby</h3>
 
