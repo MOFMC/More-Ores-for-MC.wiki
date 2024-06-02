@@ -74,8 +74,8 @@
 * Ruby Sword
 * Ruby Axe
 * Ruby Pickaxe
-* Ruby Hoe
 * Ruby Shovel
+* Ruby Hoe
 <h3>Pyrite</h3>
 
 * Pyrite Ingot
@@ -83,8 +83,8 @@
 * Pyrite Sword
 * Pyrite Axe
 * Pyrite Pickaxe
-* Pyrite Hoe
 * Pyrite Shovel
+* Pyrite Hoe
 <h3>Titanium</h3>
 
 * Titanium Rod
@@ -92,8 +92,8 @@
 * Titanium Sword
 * Titanium Axe
 * Titanium Pickaxe
-* Titanium Hoe
 * Titanium Shovel
+* Titanium Hoe
 <h3>Purple Sapphire</h3>
 
 * Purple Sapphire
@@ -101,8 +101,8 @@
 * Purple Sapphire Sword
 * Purple Sapphire Axe
 * Purple Sapphire Pickaxe
-* Purple Sapphire Hoe
 * Purple Sapphire Shovel
+* Purple Sapphire Hoe
 <h3>Tin</h3>
 
 * Tin Ingot
@@ -110,13 +110,16 @@
 * Tin Sword
 * Tin Pickaxe
 * Tin Axe
-* Tin Hoe
 * Tin Shovel
+* Tin Hoe
 <h3>Rainbow</h3>
 
 * Rainbow Gem
-* Rainbow 
-* Rainbow 
+* Rainbow Sword
+* Rainbow Pickaxe
+* Rainbow Axe
+* Rainbow Shovel
+* Rainbow Hoe
 <h2>Armor</h2>
 <h3>Ruby</h3>
 
@@ -142,6 +145,15 @@
 * Purple Sapphire Chestplate
 * Purple Sapphire Leggings
 * Purple Sapphire Boots
-<h2>In Development</h2>
-<h3>Tin Ore</h3>
-<h3>Potential: Light Crystal Ore</h3>
+<h3>Tin</h3>
+
+* Tin Helmet
+* Tin Chestplate
+* Tin Leggings
+* Tin Boots
+<h3>Rainbow</h3>
+
+* Rainbow Helmet
+* Rainbow Chestplate
+* Rainbow Leggings
+* Rainbow Boots
